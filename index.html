@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>کلاس 1.33.54</title>
+<title>کلاس 1.33.55</title>
 <meta name="theme-color" content="#0b7a91">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -253,10 +253,10 @@ const HELP=[
 <li><b>📊 مقایسهٔ کلاس‌ها</b> میانگین حضور کلاس‌ها را کنار هم می‌گذارد.</li>
 <li>خروجی: <b>📤 TXT</b>، <b>📨 ارسال / کپی</b>، <b>🖼 تصویر</b>.</li></ul>`],
 ['🎓 کارنامه و گواهی',`<ul>
-<li><b>نمرهٔ کل دوره</b> (۰ تا ۱۰۰) به‌طور خودکار فقط از گزینه‌های تیک‌خوردهٔ هر زبان‌آموز در فرم گزارش روزانه ساخته می‌شود؛ متن آزاد و توضیحات متنی در نمره دخالت ندارند. با «📊 نمرهٔ کل دوره» می‌توانید آن را دستی هم ثبت کنید.</li>
+<li><b>نمرهٔ کل دوره</b> (۰ تا ۱۰۰) از میانگین نمره‌های نهایی ماهانهٔ معتبر در بازهٔ ترم و حضور زبان‌آموز محاسبه می‌شود؛ متن آزاد گزارش در امتیازدهی دخالت ندارد. تیک ۱۰۰ درصدی ۴ امتیاز و تیک ۵۰ درصدی ۲ امتیاز کسر می‌کند و ضریب نمرهٔ منفی کلاس اعمال می‌شود. با «📊 نمرهٔ کل دوره» می‌توانید نمرهٔ نهایی را دستی هم ثبت کنید.</li>
 <li><b>📝 ثبت نمره (پایان دوره)</b>: کلاس را انتخاب کنید، روی نام زبان‌آموز بزنید و نمرهٔ هر مهارت را وارد کنید.</li>
 <li><b>📄 کارنامه</b> (متن قابل ارسال یا چاپ/PDF) ترتیبش این است: کلاس و ترم، <b>حضور</b> (تعداد جلسات برگزارشده، غیبت، تأخیر)، <b>نمرهٔ بخش‌ها</b> (بخش‌های با نمرهٔ ۱۰۰ نمایش داده نمی‌شوند)، <b>نمرهٔ کل دوره</b>، سپس <b>آزمون پایان دوره</b> زیر هم، و در پایان نکات و توضیح معلم.</li>
-<li><b>📅 کارنامهٔ ماهانه:</b> در پنجرهٔ کارنامه، بالای صفحه «کارنامهٔ ماهانه» را بزنید (یا در پروفایل زبان‌آموز «📅 ماهانه»). ماه و سال را انتخاب کنید. نمره فقط از گزینه‌های آموزشی تیک‌خورده در فرم گزارش روزانه محاسبه می‌شود؛ غیبت در محاسبه نمره دخالت ندارد و متن آزاد در امتیازدهی استفاده نمی‌شود. نمرهٔ ماه میانگین نمرهٔ بخش‌هاست. آزمون پایان دوره در کارنامهٔ ماهانه نیست. اگر در آن ماه گزارشی ثبت نشده باشد، نمره نمایش داده نمی‌شود.</li>
+<li><b>📅 کارنامهٔ ماهانه:</b> در پنجرهٔ کارنامه، بالای صفحه «کارنامهٔ ماهانه» را بزنید (یا در پروفایل زبان‌آموز «📅 ماهانه»). ماه و سال را انتخاب کنید. هر تیک ۱۰۰ درصدی ۴ امتیاز و هر تیک ۵۰ درصدی ۲ امتیاز از نمرهٔ بخش مربوط کم می‌کند؛ ضریب نمرهٔ منفی کلاس نیز اعمال می‌شود. یک غیبت نخست بدون کسر است و از غیبت دوم به بعد برای هر غیبت ۴ امتیاز از نمرهٔ نهایی ماه کسر می‌شود. غیبت در نمرهٔ بخش‌ها اثر ندارد. اگر زبان‌آموز در آن ماه در آموزشگاه حضور داشته و گزارش منفی یا غیبت نداشته باشد، نمرهٔ پایه ۱۰۰ است. متن آزاد در امتیازدهی استفاده نمی‌شود. آزمون پایان دوره در کارنامهٔ ماهانه نیست.</li>
 <li><b>🎓 گواهی</b> هم از صفحهٔ کلاس برای هر زبان‌آموز ساخته می‌شود.</li>
 </ul>`],
 ['🔎 جستجو',`<p>حداقل دو حرف بنویسید؛ در زبان‌آموزان، کلاس‌ها، گزارش‌ها و رویدادها جستجو می‌شود.</p>`],
@@ -283,7 +283,7 @@ const HELP=[
 <li><b>تقویم جلسه‌ای را نشان نمی‌دهد:</b> تاریخ ترم‌ها را در فرم کلاس بررسی کنید. اگر هیچ تاریخی نباشد، برنامه فقط روزهای هفته را بدون محدودیت می‌چیند.</li>
 <li><b>داده‌ها ناپدید شدند:</b> از «🕘 نسخه‌های خودکار» یا آخرین فایل پشتیبان بازیابی کنید.</li></ul>`]
 ];
-function vHelp(){return `<h3>❓ راهنمای برنامه</h3><div class="m">بخش‌ها را باز کنید یا موضوع را در کادر زیر جستجو کنید.</div><input id="hs" type="search" placeholder="جستجو در راهنما…" oninput="helpFind(this.value)"><div id="hp" class="hp">${HELP.map(([t,b],i)=>`<details class="grp"${i==0?' open':''}><summary>${t}</summary><div class="card">${b}</div></details>`).join('')}</div><div class="card m">نسخهٔ برنامه 1.33.54 — داده‌ها فقط روی همین دستگاه ذخیره می‌شوند.</div>`}
+function vHelp(){return `<h3>❓ راهنمای برنامه</h3><div class="m">بخش‌ها را باز کنید یا موضوع را در کادر زیر جستجو کنید.</div><input id="hs" type="search" placeholder="جستجو در راهنما…" oninput="helpFind(this.value)"><div id="hp" class="hp">${HELP.map(([t,b],i)=>`<details class="grp"${i==0?' open':''}><summary>${t}</summary><div class="card">${b}</div></details>`).join('')}</div><div class="card m">نسخهٔ برنامه 1.33.55 — داده‌ها فقط روی همین دستگاه ذخیره می‌شوند.</div>`}
 function helpFind(q){q=(q||'').trim();document.querySelectorAll('#hp details').forEach(d=>{const ok=!q||d.textContent.includes(q);d.style.display=ok?'':'none';if(q)d.open=ok})}
 
 
@@ -408,7 +408,7 @@ function autoMake(code,silent,syncRange=true){
  const comment=autoCommentForScore(score,code,type==='monthly'?ACM.year:null,type==='monthly'?ACM.month:null);if(comment)content=(content||'')+'\n\n'+(score>=100?'پیام تشویقی:':'توضیحات برای پیشرفت:')+'\n'+comment;
  const existing=ACR().find(x=>x.className==cls&&x.studentCode==code&&x.type==type&&(type==='monthly'?x.year==ACM.year&&x.month==ACM.month:type==='periodic'?x.from==periodFrom&&x.to==periodTo:+(x.termNumber||x.term)===termNumber));
  const history=existing?[...(existing.history||[]),{version:existing.version,content:existing.content,status:existing.status,updatedAt:existing.updatedAt}]:[];
- const rec={id:existing?.id||('AC'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),studentCode:code,studentName:s.first+' '+s.last,className:cls,year:fy,month:fm,from:periodFrom,to:periodTo,termNumber,type,content,status:score!=null?'نیازمند بازبینی':'داده محدود — نیازمند بازبینی',version:(existing?.version||0)+1,createdAt:existing?.createdAt||Date.now(),updatedAt:Date.now(),sourceSnapshot:sources.map(r=>({date:r.date,class:r.class,text:r.text,form:r.form?JSON.parse(JSON.stringify(r.form)):null,studentCode:code})),sourceCount:sources.length,score,scoreEngineVersion:2,history};
+ const rec={id:existing?.id||('AC'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)),studentCode:code,studentName:s.first+' '+s.last,className:cls,year:fy,month:fm,from:periodFrom,to:periodTo,termNumber,type,content,status:score!=null?'نیازمند بازبینی':'داده محدود — نیازمند بازبینی',version:(existing?.version||0)+1,createdAt:existing?.createdAt||Date.now(),updatedAt:Date.now(),sourceSnapshot:sources.map(r=>({date:r.date,class:r.class,text:r.text,form:r.form?JSON.parse(JSON.stringify(r.form)):null,studentCode:code})),sourceCount:sources.length,score,scoreEngineVersion:3,history};
  if(existing)Object.assign(existing,rec);else ACR().push(rec);save();if(!silent)autoCardOpen(rec.id);return true;
 }
 function recalculateAutoCardsForClassMonth(className,y,m){
@@ -736,13 +736,14 @@ function penaltyKind(label){
  if((x.includes('تکلیف')||x.includes('تکالیف'))&&(notDone||lenient||incomplete))return{group:'homework',points:notDone?4:2};
  return{group:'other:'+x,points:4};
 }
-function reportPenaltyPoints(labels){const groups={};(labels||[]).forEach(label=>{const p=penaltyKind(label);groups[p.group]=Math.max(groups[p.group]||0,p.points)});return Object.values(groups).reduce((a,b)=>a+b,0)}
+function reportPenaltyGroups(labels){const groups={};(labels||[]).forEach(label=>{const p=penaltyKind(label);groups[p.group]=Math.max(groups[p.group]||0,p.points)});return groups}
+function reportPenaltyPoints(labels){return Object.values(reportPenaltyGroups(labels)).reduce((a,b)=>a+b,0)}
 function classPenaltyCoefficient(c,y,m){if(!c)return 1;const list=Array.isArray(c.negativeMultiplierHistory)?c.negativeMultiplierHistory:[],key=y*12+m;const valid=list.filter(x=>+x.year&&+x.month>=1&&+x.month<=12&&key>=(+x.year*12 + +x.month)).sort((a,b)=>(+a.year*12 + +a.month)-(+b.year*12 + +b.month));const n=valid.length?+valid[valid.length-1].value:(list.length?1:1);return n>=1&&n<=4?n:1}
 function monthData(code,y,m,limit=null){
  const s=A().find(x=>String(x.code)===String(code));if(!s)return null;
  const full=rmRange(y,m),from=Math.max(full.s,limit&&limit.from!=null?limit.from:full.s),to=Math.min(full.e,limit&&limit.to!=null?limit.to:full.e),rg={s:from,e:to};
  if(from>to||!schoolOverlap(s,from,to))return{s,c:null,y,m,rg,at:null,cats:OPT().map(t=>({t,n:0,score:null})),total:null,has:false,outside:true,items:[],weak:[],note:(D.notes['studentNoteRM_'+code]||'').trim(),penalty:{ticks:0,absence:0,total:0}};
- const opts=OPT(),n=opts.map(()=>0),tickItems=[],classSet=classesForStudentRange(code,from,to);let reportCount=0,absentCount=0,lateCount=0,tickPenalty=0;const ad=[],ld=[];
+ const opts=OPT(),n=opts.map(()=>0),tickItems=[],classSet=classesForStudentRange(code,from,to),groupPenalty={};let reportCount=0,absentCount=0,lateCount=0,tickPenalty=0;const ad=[],ld=[];
  R().forEach(r=>{
   const[d,k]=dayOf(r);if(k==2||d<from||d>to||!schoolPresentAt(s,d))return;
   const q=reportTickData(r,code);if(!q.form)return;
@@ -750,14 +751,14 @@ function monthData(code,y,m,limit=null){
   reportCount++;
   if(q.absent){absentCount++;ad.push(r.date)}else if(q.late){lateCount++;ld.push(r.date)}
   q.opts.forEach(label=>{const j=opts.findIndex(v=>norm(v)===norm(label));if(j>=0)n[j]++});
-  const coef=classPenaltyCoefficient(rc||classSet[0]||null,y,m);tickPenalty+=reportPenaltyPoints(q.opts)*coef;
+  const coef=classPenaltyCoefficient(rc||classSet[0]||null,y,m),groups=reportPenaltyGroups(q.opts);Object.keys(groups).forEach(g=>{groupPenalty[g]=(groupPenalty[g]||0)+groups[g]*coef});tickPenalty+=Object.values(groups).reduce((a,b)=>a+b,0)*coef;
   if(tickHasStatus(q))tickItems.push({r,t:q.opts.join('\n'),st:q.absent?'   ❌ غایب':q.late?'   ⏰ تأخیر':''});
  });
  const c=classSet.find(x=>classMemberOverlap(code,x,from,to))||classSet[0]||null;
  const at={t:reportCount,ab:absentCount,lt:lateCount,ad,ld,cls:c?c.name:'',classes:classSet.map(x=>x.name)};
  const presentCount=Math.max(0,at.t-at.ab);
- // Keep the existing per-category calculation intact; it remains a separate educational detail.
- const cats=opts.map((tt,j)=>({t:tt,n:n[j],score:presentCount>0?Math.max(0,100-(n[j]*100/MSESS)*(reportCount*2/presentCount)):null}));
+ // Section scores follow the agreed point deductions; absence affects only the monthly final score.
+ const cats=opts.map((tt,j)=>{const g=penaltyKind(tt).group;return{t:tt,n:n[j],score:reportCount>0?Math.max(0,100-(groupPenalty[g]||0)):null}});
  const has=reportCount>0;
  const absencePenalty=4*Math.max(0,absentCount-1);
  const total=Math.max(0,Math.round((100-tickPenalty-absencePenalty)*10)/10);
@@ -855,17 +856,23 @@ const gAvg=(l,k)=>{const v=l.map(x=>+x[k]).filter(n=>!isNaN(n)&&n>=0);return v.l
 // The course counts as 24 sessions. Every ready-made status (the up to 8 «توضیحات آماده») is one part of the report card, starting at 100.
 // Only selected form.marks[studentCode].opts are counted. Narrative report text and marks.other are ignored.
 const SESS=24,fm1=v=>String(Math.round(v*10)/10);
-function courseStat(code){const si=A().findIndex(x=>String(x.code)===String(code));if(si<0)return null;const ci=clsOf(code),c=ci>=0?C()[ci]:null,opts=OPT();
- const a=c?effA(code,c):null,z=c?Cal.parse(os(c,'end')):null,rng=a!=null||z!=null,n=opts.map(()=>0);let markedReports=0;
- R().forEach(r=>{
-  const[d,k]=dayOf(r);if(k==2){if(rng)return}else{if(a!=null&&d<a)return;if(z!=null&&d>z)return}
-  if(c&&norm(r.class||'')&&norm(r.class||'')!==norm(c.name))return;
-  const q=reportTickData(r,code);if(!q.form)return;
-  if(tickHasStatus(q))markedReports++;
-  q.opts.forEach(label=>{const j=opts.findIndex(v=>norm(v)===norm(label));if(j>=0)n[j]++});
- });
- const SZ=sessOf(c),cats=opts.map((t,j)=>({t,n:n[j],score:Math.max(0,100-n[j]*100/SZ)})),auto=cats.length?Math.round(cats.reduce((u,v)=>u+v.score,0)/cats.length*10)/10:null;
- return{cats,auto,marked:cats.reduce((u,v)=>u+v.n,0),reports:markedReports,ranged:rng}}
+function courseStat(code){
+ const si=A().findIndex(x=>String(x.code)===String(code));if(si<0)return null;
+ const s=A()[si],ci=clsOf(code),c=ci>=0?C()[ci]:null,opts=OPT();if(!c)return{cats:[],auto:null,marked:0,reports:0,ranged:false,months:[]};
+ const term=stTm(s,c),td=tmDates(c,term);let start=Cal.parse(td.start),end=Cal.parse(td.end);
+ const classReports=R().filter(r=>{const[d,k]=dayOf(r),rn=norm(r.class||'');return k!==2&&(!rn||rn===norm(c.name))&&d!=null});
+ if(start==null){const ds=classReports.map(r=>dayOf(r)[0]).filter(Number.isFinite);start=ds.length?Math.min(...ds):today()}
+ if(end==null)end=today();
+ const ea=effA(code,c);if(ea!=null)start=Math.max(start,ea);
+ if(end<start)return{cats:opts.map(t=>({t,n:0,score:null})),auto:null,marked:0,reports:0,ranged:true,months:[]};
+ const jStart=Cal.jal(start),jEnd=Cal.jal(end),months=[];let yy=jStart[0],mm=jStart[1],guard=0;
+ while((yy<jEnd[0]||(yy===jEnd[0]&&mm<=jEnd[1]))&&guard++<36){const rg=rmRange(yy,mm),from=Math.max(start,rg.s),to=Math.min(end,rg.e);if(classMemberOverlap(code,c,from,to)){const md=monthData(code,yy,mm,{from,to});if(md&&!md.outside&&md.total!=null)months.push({year:yy,month:mm,total:md.total,penalty:md.penalty})}mm++;if(mm>12){mm=1;yy++}}
+ const auto=months.length?Math.round(months.reduce((a,x)=>a+x.total,0)/months.length*10)/10:null;
+ const counts=opts.map(()=>0),groupPenalty={};let markedReports=0,marked=0;
+ classReports.forEach(r=>{const[d]=dayOf(r);if(d<start||d>end||!schoolPresentAt(s,d)||!classMemberAt(code,c,d))return;const q=reportTickData(r,code);if(!q.form)return;if(tickHasStatus(q))markedReports++;q.opts.forEach(label=>{const j=opts.findIndex(v=>norm(v)===norm(label));if(j>=0)counts[j]++});const groups=reportPenaltyGroups(q.opts),j=Cal.jal(d),coef=classPenaltyCoefficient(c,j[0],j[1]);Object.keys(groups).forEach(g=>{groupPenalty[g]=(groupPenalty[g]||0)+groups[g]*coef})});
+ const cats=opts.map((t,j)=>{const g=penaltyKind(t).group;return{t,n:counts[j],score:Math.max(0,100-(groupPenalty[g]||0))}});marked=counts.reduce((a,b)=>a+b,0);
+ return{cats,auto,marked,reports:markedReports,ranged:true,months,term,start,end}
+}
 
 const totalOf=code=>{const f=finOf(code),m=f&&+f.total>=0?+f.total:null,st=courseStat(code),a=st?st.auto:null;return{manual:m,auto:a,final:m!=null?m:a,note:f?os(f,'note'):'',st}};
 const totLine=t=>t.final==null?'—':fm1(t.final)+(t.manual!=null?' (ثبت دستی)':' (از گزارش‌های روزانه)');
@@ -895,11 +902,11 @@ function vAT(){const cs=C().filter(canC).sort(cmpC);
  let h=`<label>کلاس<select onchange="GC=this.value;draw()"><option value="">— همهٔ زبان‌آموزان —</option>${cs.map(c=>`<option ${c.name==GC?'selected':''} value="${E(c.name)}">${E(c.name)}</option>`).join('')}</select></label>`;
  const c=cs.find(x=>x.name==GC),mem=c?c.students.map(code=>A().find(s=>s.code==code)).filter(Boolean).sort(cmpS):A().filter(canA).sort(cmpS);
  if(!mem.length)return h+'<div class="m">هنوز زبان‌آموزی ثبت نشده است.</div>';
- return h+`<div class="m">نمره از گزارش‌های روزانه محاسبه می‌شود: کل دوره (پیش‌فرض ${SESS} جلسه؛ برای هر کلاس قابل تغییر) در نظر گرفته می‌شود و هر بار که برای زبان‌آموز یکی از وضعیت‌های آماده (بخش‌های کارنامه) ثبت شده، به‌اندازهٔ یک جلسه (صد تقسیم بر تعداد جلسات دوره) از نمرهٔ همان بخش کم می‌شود. نمرهٔ کل = میانگین بخش‌ها. برای جزئیات یا ثبت نمرهٔ نهایی دستی روی نام بزنید.</div><div class="tb">${xbtn('gt',totalsText,'course-totals'+(GC?'-'+GC.replace(/\s+/g,'_'):''))}</div>`+
+ return h+`<div class="m">نمرهٔ کل دوره از میانگین نمره‌های نهایی ماهانهٔ معتبر در بازهٔ ترم و حضور زبان‌آموز محاسبه می‌شود. کسورات هر تیک طبق شدت آن (۴ یا ۲ امتیاز) و ضریب نمرهٔ منفی کلاس اعمال می‌شود؛ غیبت فقط در نمرهٔ نهایی ماهانه اثر دارد. برای جزئیات یا ثبت نمرهٔ نهایی دستی روی نام بزنید.</div><div class="tb">${xbtn('gt',totalsText,'course-totals'+(GC?'-'+GC.replace(/\s+/g,'_'):''))}</div>`+
   mem.map(s=>{const t=totalOf(s.code),q=t.st;return`<div class="card r" style="cursor:pointer" onclick="totalDlg('${J(s.code)}')"><div>${E(s.first)} ${E(s.last)}<div class="m">${q?q.marked+' وضعیت در '+q.reports+' گزارش':''}</div></div><b>${t.final==null?'—':fm1(t.final)}</b></div>`}).join('')}
 function totalDlg(code){const s=A().find(x=>x.code==code);if(!s)return;const t=totalOf(code),q=t.st;
  const rows=q&&q.cats.length?q.cats.map(c=>`<div class="r"><span>${E(c.t)}${c.n?' <span class="m">× '+c.n+'</span>':''}</span><b>${fm1(c.score)}</b></div>`).join(''):'<div class="m">وضعیت آماده‌ای تعریف نشده است (تنظیمات ← توضیحات آماده).</div>';
- modal('نمرهٔ کل دوره — '+E(s.first)+' '+E(s.last),`<div class="m">هر بخش از ۱۰۰ شروع می‌شود و برای هر بار ثبت وضعیت ${fm1(100/sessOf(C()[clsOf(code)]))} نمره کم می‌شود (${sessOf(C()[clsOf(code)])} جلسه در دوره).${q&&q.ranged?' فقط گزارش‌های بین تاریخ شروع و پایان کلاس حساب شده‌اند.':''}</div><div class="card">${rows}<div class="r"><span><b>میانگین کل (از گزارش‌ها)</b></span><b>${t.auto==null?'—':fm1(t.auto)}</b></div></div>`+f('total','نمرهٔ نهایی دستی (۰ تا ۱۰۰؛ خالی = همان نمرهٔ محاسبه‌شده)',t.manual==null?'':String(t.manual))+f('note','توضیح (اختیاری)',t.note,2),m=>{
+ modal('نمرهٔ کل دوره — '+E(s.first)+' '+E(s.last),`<div class="m">نمرهٔ کل دوره میانگین نمره‌های نهایی ماهانهٔ معتبر در بازهٔ ترم و حضور زبان‌آموز است. نمرهٔ هر بخش بر اساس کسورات ۴ یا ۲ امتیازی و ضریب کلاس محاسبه می‌شود؛ غیبت در نمرهٔ نهایی ماهانه لحاظ می‌شود.${q&&q.ranged?' بازهٔ ترم و حضور زبان‌آموز در محاسبه لحاظ شده است.':''}</div><div class="card">${rows}<div class="r"><span><b>میانگین کل (از گزارش‌ها)</b></span><b>${t.auto==null?'—':fm1(t.auto)}</b></div></div>`+f('total','نمرهٔ نهایی دستی (۰ تا ۱۰۰؛ خالی = همان نمرهٔ محاسبه‌شده)',t.manual==null?'':String(t.manual))+f('note','توضیح (اختیاری)',t.note,2),m=>{
   const v=g(m),raw=String(v.total||'').trim();let n=-1;if(raw!==''){n=Math.round(+dg(raw));if(isNaN(n)||n<0||n>100)return toast('نمره باید بین ۰ تا ۱۰۰ باشد'),false}
   const note=String(v.note||'').trim(),old=finOf(code);
   if(n<0&&!note){if(old)D.finals=FINS().filter(x=>x!==old)}else{const rec=old||{id:'F_'+code,code};Object.assign(rec,{total:n,note,ts:Date.now()});if(!old)FINS().push(rec)}
@@ -1525,7 +1532,7 @@ pwEnter(){const m=modal('ورود به حالت مدیر','<label>رمز ۴ رق
 pwSet(){const ch=Pw.has();modal(ch?'تغییر رمز حالت مدیر':'ساخت رمز ۴ رقمی',(ch?'<label>رمز فعلی<input name="cur" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label>':'')+'<label>رمز جدید (۴ رقم)<input name="p1" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label><label>تکرار رمز جدید<input name="p2" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></label><label>پیام یادآوری (اختیاری؛ خودتان برای خودتان بنویسید)<input name="hint" value="'+E(Pw.hint())+'"></label>',m=>{const q=n=>m.querySelector('[name='+n+']').value;if(ch&&!Pw.check(q('cur')))return toast('رمز فعلی درست نیست'),false;const p=Pw.pin(q('p1'));if(p==null)return toast('رمز باید دقیقاً ۴ رقم باشد'),false;if(p!==Pw.pin(q('p2')))return toast('تکرار رمز یکسان نیست'),false;const h=q('hint').trim();if(h.indexOf(p)>=0)return toast('پیام یادآوری نباید خود رمز را داشته باشد'),false;if(!Pw.set(p,h))return toast('ذخیره نشد'),false;toast('رمز ذخیره شد')&&0;draw()})}};
 // ==== END CALENDAR / FINANCE UI ====
 // ---- settings / backup ----
-function vG(){const tl=[...new Set([...TCH(),...C().map(c=>c.teacher||'').filter(Boolean),...(ME?[ME]:[])])];return`<div class="card"><b>🧑‍🏫 نقش این دستگاه</b><div class="m">اگر نام یک معلم را انتخاب کنید و «حالت مدیر» خاموش باشد، فقط کلاس‌های همان معلم (و زبان‌آموزان و گزارش‌هایشان) نمایش داده می‌شود؛ با روشن کردن حالت مدیر همه چیز دیده می‌شود. کلاس‌ها را در فرم کلاس به معلم‌شان نسبت دهید. توجه: این فقط محدودیت نمایش است و فایل پشتیبان همهٔ اطلاعات را دارد.</div><label>این دستگاه برای<select onchange="setMe(this.value);_vis=null;draw()"><option value="">مدیر / همه</option>${tl.map(x=>`<option ${x==ME?'selected':''} value="${E(x)}">${E(x)}</option>`).join('')}</select></label></div>`+`<div class="card"><b>👩‍🏫 معلم‌ها و توضیحات آماده</b><div class="tb"><button onclick="lEd('t')">معلم‌ها</button><button onclick="lEd('o')">توضیحات آماده وضعیت بچه‌ها</button><button onclick="msgEdit()">💬 پیام‌های آماده</button></div></div><div class="card"><b>📝 توضیحات آماده کارنامه</b><div class="m">در این نسخه، نمره‌ها و وضعیت‌های خودکار فقط از تیک‌های فرم گزارش روزانه استخراج می‌شوند؛ متن آزاد گزارش و توضیح آزاد هر زبان‌آموز در محاسبه وارد نمی‌شود. کارنامه‌های خودکار قبلی در اولین اجرا دوباره محاسبه می‌شوند و نسخهٔ قبلی آن‌ها در تاریخچه می‌ماند.</div><div class="m">متن‌های اختصاصی پیشرفت و تشویقی را اینجا ثبت کنید؛ تا زمانی که متنی ثبت نکنید، این بخش‌ها در کارنامه خالی می‌مانند.</div><div class="tb"><button onclick="rcTemplateSettings('weak')">ویرایش توضیحات پیشرفت</button><button onclick="rcTemplateSettings('praise')">ویرایش متن‌های تشویقی</button></div></div><div class="card"><b>🕘 نسخه‌های خودکار</b><div class="m">برنامه روزی یک‌بار و پیش از هر بازیابی، خودش یک نسخهٔ کامل می‌سازد و ۷ نسخهٔ آخر را نگه می‌دارد. این نسخه‌ها روی همین دستگاه‌اند؛ برای نگهداری بیرونی از «دانلود فایل پشتیبان» استفاده کنید.</div><div class="tb"><button onclick="bkList()">مشاهده و بازیابی</button></div></div><div class="card"><b>💾 پشتیبان‌گیری و تبادل</b><div class="m">داده‌ها فقط روی همین دستگاه ذخیره می‌شوند. پاک کردن اطلاعات مرورگر یا حذف برنامه آن‌ها را از بین می‌برد؛ پس مرتب پشتیبان بگیرید. «ادغام» پشتیبان معلم‌ها را بدون حذف چیزی به داده‌های فعلی اضافه می‌کند. پشتیبان‌ها بین Android و آیفون قابل تبادل‌اند.</div><div class="tb"><button class="p" onclick="bk()">دانلود فایل پشتیبان</button><button onclick="bkCopy()">کپی متن پشتیبان</button>${pickBtn('♻️ بازیابی / ادغام از فایل','.json,application/json','rb')}<button onclick="rp()">بازیابی / ادغام با چسباندن متن</button></div></div><div class="card"><b>👔 حالت مدیر</b><div class="m">با رمز ۴ رقمی (اختیاری) روشن می‌شود و تا وقتی خودتان خاموش نکنید روشن می‌ماند؛ خاموش کردن رمز نمی‌خواهد. فقط مدیر باید آن را روشن کند: در حالت مدیر می‌توان رویداد، آزمون، تعطیلی و لغو جلسه را در تقویم اضافه کرد و بخش «💰 مالی» دیده می‌شود. برنامه درسی جلسه‌ها را معلم هم می‌تواند بنویسد. این انتخاب فقط روی همین دستگاه می‌ماند و در پشتیبان نیست.</div><div class="tb"><button class="${MGR?'p':''}" onclick="FU.tg()">${MGR?'✅ حالت مدیر روشن است (برای خاموش کردن بزنید)':'⬜ حالت مدیر خاموش است (برای روشن کردن بزنید)'}</button><button onclick="FU.pwSet()">${Pw.has()?'🔑 تغییر رمز حالت مدیر…':'🔑 ساخت رمز ۴ رقمی برای حالت مدیر'}</button></div></div><div class="card r"><span>نمایش ارقام فارسی (۱۲۳)</span><button class="${SS().fa?'p':''}" onclick="faToggle()">${SS().fa?'روشن':'خاموش'}</button></div><div class="card m">نسخه وب 1.33.54</div>`}
+function vG(){const tl=[...new Set([...TCH(),...C().map(c=>c.teacher||'').filter(Boolean),...(ME?[ME]:[])])];return`<div class="card"><b>🧑‍🏫 نقش این دستگاه</b><div class="m">اگر نام یک معلم را انتخاب کنید و «حالت مدیر» خاموش باشد، فقط کلاس‌های همان معلم (و زبان‌آموزان و گزارش‌هایشان) نمایش داده می‌شود؛ با روشن کردن حالت مدیر همه چیز دیده می‌شود. کلاس‌ها را در فرم کلاس به معلم‌شان نسبت دهید. توجه: این فقط محدودیت نمایش است و فایل پشتیبان همهٔ اطلاعات را دارد.</div><label>این دستگاه برای<select onchange="setMe(this.value);_vis=null;draw()"><option value="">مدیر / همه</option>${tl.map(x=>`<option ${x==ME?'selected':''} value="${E(x)}">${E(x)}</option>`).join('')}</select></label></div>`+`<div class="card"><b>👩‍🏫 معلم‌ها و توضیحات آماده</b><div class="tb"><button onclick="lEd('t')">معلم‌ها</button><button onclick="lEd('o')">توضیحات آماده وضعیت بچه‌ها</button><button onclick="msgEdit()">💬 پیام‌های آماده</button></div></div><div class="card"><b>📝 توضیحات آماده کارنامه</b><div class="m">در این نسخه، نمره‌ها و وضعیت‌های خودکار فقط از تیک‌های فرم گزارش روزانه استخراج می‌شوند؛ متن آزاد گزارش و توضیح آزاد هر زبان‌آموز در محاسبه وارد نمی‌شود. کارنامه‌های خودکار قبلی در اولین اجرا دوباره محاسبه می‌شوند و نسخهٔ قبلی آن‌ها در تاریخچه می‌ماند.</div><div class="m">متن‌های اختصاصی پیشرفت و تشویقی را اینجا ثبت کنید؛ تا زمانی که متنی ثبت نکنید، این بخش‌ها در کارنامه خالی می‌مانند.</div><div class="tb"><button onclick="rcTemplateSettings('weak')">ویرایش توضیحات پیشرفت</button><button onclick="rcTemplateSettings('praise')">ویرایش متن‌های تشویقی</button></div></div><div class="card"><b>🕘 نسخه‌های خودکار</b><div class="m">برنامه روزی یک‌بار و پیش از هر بازیابی، خودش یک نسخهٔ کامل می‌سازد و ۷ نسخهٔ آخر را نگه می‌دارد. این نسخه‌ها روی همین دستگاه‌اند؛ برای نگهداری بیرونی از «دانلود فایل پشتیبان» استفاده کنید.</div><div class="tb"><button onclick="bkList()">مشاهده و بازیابی</button></div></div><div class="card"><b>💾 پشتیبان‌گیری و تبادل</b><div class="m">داده‌ها فقط روی همین دستگاه ذخیره می‌شوند. پاک کردن اطلاعات مرورگر یا حذف برنامه آن‌ها را از بین می‌برد؛ پس مرتب پشتیبان بگیرید. «ادغام» پشتیبان معلم‌ها را بدون حذف چیزی به داده‌های فعلی اضافه می‌کند. پشتیبان‌ها بین Android و آیفون قابل تبادل‌اند.</div><div class="tb"><button class="p" onclick="bk()">دانلود فایل پشتیبان</button><button onclick="bkCopy()">کپی متن پشتیبان</button>${pickBtn('♻️ بازیابی / ادغام از فایل','.json,application/json','rb')}<button onclick="rp()">بازیابی / ادغام با چسباندن متن</button></div></div><div class="card"><b>👔 حالت مدیر</b><div class="m">با رمز ۴ رقمی (اختیاری) روشن می‌شود و تا وقتی خودتان خاموش نکنید روشن می‌ماند؛ خاموش کردن رمز نمی‌خواهد. فقط مدیر باید آن را روشن کند: در حالت مدیر می‌توان رویداد، آزمون، تعطیلی و لغو جلسه را در تقویم اضافه کرد و بخش «💰 مالی» دیده می‌شود. برنامه درسی جلسه‌ها را معلم هم می‌تواند بنویسد. این انتخاب فقط روی همین دستگاه می‌ماند و در پشتیبان نیست.</div><div class="tb"><button class="${MGR?'p':''}" onclick="FU.tg()">${MGR?'✅ حالت مدیر روشن است (برای خاموش کردن بزنید)':'⬜ حالت مدیر خاموش است (برای روشن کردن بزنید)'}</button><button onclick="FU.pwSet()">${Pw.has()?'🔑 تغییر رمز حالت مدیر…':'🔑 ساخت رمز ۴ رقمی برای حالت مدیر'}</button></div></div><div class="card r"><span>نمایش ارقام فارسی (۱۲۳)</span><button class="${SS().fa?'p':''}" onclick="faToggle()">${SS().fa?'روشن':'خاموش'}</button></div><div class="card m">نسخه وب 1.33.55</div>`}
 function lEd(k){const t=k=='t',cur=t?TCH():OPT();modal(t?'معلم‌ها':'توضیحات آماده',`<div class="m">${t?'نام هر معلم در یک خط':'هر توضیح در یک خط (حداکثر ۸ مورد)'}</div><textarea name="t" rows="9">${E(cur.join('\n'))}</textarea>`,m=>{const L=uniq(m.querySelector('[name=t]').value.split(/\r?\n/));if(!t&&L.length>8)return toast('حداکثر ۸ مورد مجاز است'),false;SS()[t?'teachers':'options']=L;save();toast('ذخیره شد')})}
 const bj=()=>JSON.stringify({app:'class',version:10,exportedAt:Date.now(),students:D.students,classes:D.classes,reports:D.reports,notes:D.notes,settings:D.settings||{},events:EVS(),grades:GRD(),finals:FINS(),terms:TRM(),archivedStudents:D.archivedStudents||[],studentHistory:D.studentHistory||[],autoReportCards:D.autoReportCards||[]},null,2);
 // ---- automatic snapshots: IndexedDB (localStorage's ~5 MB is not enough to keep history) ----
@@ -1559,18 +1566,18 @@ const m=modal('بازیابی اطلاعات','<b>ادغام:</b> اطلاعات
 m.querySelector('.bt').insertAdjacentHTML('afterbegin','<button class="d" id="rr">جایگزینی</button>');m.querySelector('#rr').onclick=()=>{m.remove();ask('اطلاعات فعلی حذف و با فایل عوض می‌شود. ادامه؟',()=>{AutoBk.take('before-restore');const o=a=>(Array.isArray(a)?a:[]).filter(x=>x&&typeof x=='object');D={students:o(r.students),classes:o(r.classes).map(c=>({...c,students:Array.isArray(c.students)?c.students.map(String):[]})),reports:o(r.reports),notes:r.notes&&typeof r.notes=='object'?r.notes:{},settings:r.settings&&typeof r.settings=='object'?r.settings:(D.settings||{}),events:Array.isArray(r.events)?o(r.events):EVS(),grades:Array.isArray(r.grades)?o(r.grades):[],finals:Array.isArray(r.finals)?o(r.finals):[],terms:Array.isArray(r.terms)?o(r.terms):[],archivedStudents:Array.isArray(r.archivedStudents)?o(r.archivedStudents):[],studentHistory:Array.isArray(r.studentHistory)?o(r.studentHistory):[],autoReportCards:Array.isArray(r.autoReportCards)?o(r.autoReportCards):[]};D.reports.forEach(rep=>{const F=OBJ(rep.form)?rep.form:null;if(!F)return;const codes=new Set([...(Array.isArray(F.absent)?F.absent:[]),...(Array.isArray(F.late)?F.late:[]),...Object.keys(OBJ(F.marks)?F.marks:{})].map(String));const ss=OBJ(F.studentSnapshots)?F.studentSnapshots:{};codes.forEach(code=>{let st=D.students.find(x=>String(x.code)==code)||D.archivedStudents.find(x=>String(x.code)==code);if(!st){st={code,first:'',last:'',archivedAt:Date.now(),archivedDate:rep.date||'',archiveReason:'ارجاع تاریخی در پشتیبان؛ مشخصات زبان‌آموز در فایل موجود نبود',unresolved:true};if(!D.archivedStudents.some(x=>String(x.code)==code))D.archivedStudents.push(st)}if(!ss[code]||typeof ss[code]!=='object')ss[code]={code,first:st.first||'',last:st.last||''}});F.studentSnapshots=ss});Cal.touch();fix();save();toast('بازیابی انجام شد');draw()},'جایگزین')}}
 const rb=async f=>{if(f)restore(await f.text())},rp=()=>modal('بازیابی',`<textarea name="t" rows="10" placeholder="متن فایل پشتیبان را اینجا بچسبانید"></textarea>`,m=>{restore(m.querySelector('[name=t]').value)},'ادامه');
 function migrateAutoCardsToTickEngine(){
- if(Number(SS().tickScoreEngineVersion||0)>=2)return;
+ if(Number(SS().tickScoreEngineVersion||0)>=3)return;
  const saved={mode:ACM_MODE,cls:ACM.cls,year:ACM.year,month:ACM.month,from:ACM_FROM,to:ACM_TO,term:ACM_TERM};
  try{
   ACR().slice().forEach(card=>{
-   if(!card||Number(card.scoreEngineVersion||0)>=2||!card.studentCode||!card.className||!['monthly','periodic','endterm'].includes(card.type))return;
+   if(!card||Number(card.scoreEngineVersion||0)>=3||!card.studentCode||!card.className||!['monthly','periodic','endterm'].includes(card.type))return;
    const s=A().find(x=>String(x.code)===String(card.studentCode)),c=C().find(x=>norm(x.name)===norm(card.className));if(!s||!c)return;
    if(card.type==='monthly'){const y=Number(card.year),m=Number(card.month);if(!y||m<1||m>12)return;ACM_MODE='monthly';ACM.year=y;ACM.month=m;}
    else if(card.type==='periodic'){if(!/^\d{4}\/\d{2}$/.test(String(card.from))||!/^\d{4}\/\d{2}$/.test(String(card.to)))return;ACM_MODE='periodic';ACM_FROM=card.from;ACM_TO=card.to;}
    else{ACM_MODE='endterm';ACM_TERM=+(card.termNumber||card.term||0);if(!(ACM_TERM>=1&&ACM_TERM<=4))return;}
    ACM.cls=card.className;autoMake(card.studentCode,true,false);
   });
-  SS().tickScoreEngineVersion=2;save();
+  SS().tickScoreEngineVersion=3;save();
  }catch(e){console.error('Automatic report-card scoring migration failed:',e)}
  finally{ACM_MODE=saved.mode;ACM.cls=saved.cls;ACM.year=saved.year;ACM.month=saved.month;ACM_FROM=saved.from;ACM_TO=saved.to;ACM_TERM=saved.term}
 }
