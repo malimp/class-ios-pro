@@ -1,4 +1,4 @@
-const VERSION='v1.33.61';
+const VERSION='v1.33.62';
 const CACHE='class-shell-'+VERSION;
 const ASSETS=[
  './index.html',
